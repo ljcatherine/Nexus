@@ -136,10 +136,10 @@ anything. See [Architecture](docs/ARCHITECTURE.md).
 
 | | iPhone | Linux | Windows | Web |
 |---|:-:|:-:|:-:|:-:|
-| SSH terminals with pinned host keys | ✅ | ✅ | ✅ | — |
+| SSH terminals with pinned host keys | ✅ | ✅ | ✅ | ✅ |
 | Files over SFTP | ✅ | ✅ read-only on Debian | ✅ read-only on Debian | Read-only workspace files |
-| systemd services, logs, processes | ✅ | ✅ | ✅ | — |
-| Live host health and alerts | ✅ | ✅ | ✅ | — |
+| systemd services, logs, processes | ✅ | ✅ | ✅ | ✅ |
+| Live host health and alerts | ✅ | ✅ | ✅ | ✅ |
 | AI chat (NexusAI, OpenAI-compatible) | ✅ | ✅ | ✅ | ✅ |
 | Codex and Claude Code agents | — | ✅ | ✅ | — |
 | Code editor, Git, tasks | — | ✅ | ✅ | — |
