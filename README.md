@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/nexus-icon.svg" width="128" alt="Nexus Orbit N icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Nexus: Your home lab, everywhere · iPhone, Linux, Windows and the browser">
+</picture>
 
 # Nexus
 
+[![iOS](https://img.shields.io/badge/iOS-SwiftUI-0B1430?style=flat-square&logo=apple&logoColor=E9EDF7&labelColor=070C18)](https://github.com/ljcatherine/NexusiOS) [![Linux](https://img.shields.io/badge/Linux-Rust%20%C2%B7%20Nix-0B1430?style=flat-square&logo=nixos&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusNix) [![Windows](https://img.shields.io/badge/Windows-Rust-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows) [![Web](https://img.shields.io/badge/Web-Astro%20%C2%B7%20Workers-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](https://github.com/ljcatherine/NexusOnline) [![Gateway](https://img.shields.io/badge/gateway-Go%20%C2%B7%20Debian-0B1430?style=flat-square&logo=go&logoColor=7CE8CA&labelColor=070C18)](https://github.com/ljcatherine/NexusBackend)
+
 **Your home lab, everywhere.**<br>
 One ecosystem for running Linux servers, AI models and your own code from an iPhone, a Linux or Windows desktop, or a browser, all behind one owner-only gateway.
-
-[![iOS](https://img.shields.io/badge/iOS-SwiftUI-0B1430?style=flat-square&logo=apple&logoColor=E9EDF7&labelColor=070C18)](https://github.com/ljcatherine/NexusiOS)
-[![Linux](https://img.shields.io/badge/Linux-Rust%20%C2%B7%20Nix-0B1430?style=flat-square&logo=nixos&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusNix)
-[![Windows](https://img.shields.io/badge/Windows-Rust-0B1430?style=flat-square&logo=windows&logoColor=9CBCFF&labelColor=070C18)](https://github.com/ljcatherine/NexusWindows)
-[![Web](https://img.shields.io/badge/Web-Astro%20%C2%B7%20Workers-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](https://github.com/ljcatherine/NexusOnline)
-[![Gateway](https://img.shields.io/badge/gateway-Go%20%C2%B7%20Debian-0B1430?style=flat-square&logo=go&logoColor=7CE8CA&labelColor=070C18)](https://github.com/ljcatherine/NexusBackend)
 
 [**nexus.liamjc.dev**](https://nexus.liamjc.dev) ·
 [Docs](docs/README.md) ·
@@ -25,6 +25,18 @@ One ecosystem for running Linux servers, AI models and your own code from an iPh
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Nexus at a glance: 5 apps; 1 owner-only gateway; 4 ways in; Owner only.">
+</picture>
+
+- **5 apps** share the ecosystem: NexusiOS, NexusNix, NexusWindows, NexusOnline and NexusAI.
+- **1 owner-only gateway** sits behind every client.
+- **4 ways in:** an iPhone, a Linux or Windows desktop, or a browser.
 
 ## The apps
 
