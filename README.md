@@ -102,41 +102,11 @@ iPhone can switch models and run agents.
 
 ## How it fits together
 
-```mermaid
-flowchart LR
-    subgraph Clients
-        I["📱 Nexus iPhone"]
-        L["🐧 Nexus Desktop (Linux)"]
-        W["🪟 Nexus Desktop (Windows)"]
-        O["🌐 Nexus Online"]
-    end
-
-    subgraph CF["Cloudflare"]
-        A["Access<br/>owner-only sign-in"]
-        GWK["nexus-gateway Worker"]
-        ONW["nexus-online Worker"]
-    end
-
-    subgraph DEB["Debian server"]
-        T["cloudflared tunnel"]
-        G["Nexus gateway (Go)"]
-        OR["Agent orchestrator"]
-        WA["Workspace agent"]
-        RO["nexus-ro helper"]
-    end
-
-    N["NixOS workstation<br/>workspace agent"]
-    P["PS5 · NexusAI<br/>1.0.0"]
-
-    I & L & W --> A --> GWK --> T --> G
-    O --> A --> ONW --> T
-    G --> OR --> P
-    G --> P
-    OR --> WA & N
-    L & W -- "SSH forced command" --> RO
-    I & L & W -- "SSH over LAN / Tailscale<br/>pinned host keys" --> DEB & N
-    I -. "one-time passcode<br/>unlocks the desktops" .-> L & W
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
+  <img src="assets/readme/architecture-light.svg" alt="The Nexus iPhone, Linux desktop, Windows desktop and Nexus Online apps sign in through Cloudflare Access, which routes to the nexus-gateway Worker or the nexus-online Worker. Both go through a cloudflared tunnel to the Nexus gateway on the Debian server, which talks to the agent orchestrator, the workspace agent, and NexusAI on the PS5. The orchestrator also reaches the NixOS workstation. The desktops use an SSH forced command for the nexus-ro helper, and every client can reach the Debian server and the NixOS workstation over SSH on the LAN or Tailscale with pinned host keys. The iPhone unlocks the desktops with a one-time passcode.">
+</picture>
 
 Every client can work on its own over your LAN or Tailscale. The gateway path
 adds remote access without opening a single inbound port: Cloudflare Access
